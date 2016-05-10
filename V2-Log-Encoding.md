@@ -78,4 +78,4 @@ This is ignored as it can be inferred from the `LogTimeStamp` and the `IntervalL
 		
 The compressed payload is a Base64Encoded, ZLIB compressed encoding (RFC-1950) of an HdrHistogram.
 
-The [[Histogram-format]] is a standard format.
+The [[Encoded-Histogram-format]] is a standard format.
