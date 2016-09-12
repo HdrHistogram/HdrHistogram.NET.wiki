@@ -44,7 +44,16 @@ Ignored when parsed.
 	
 ## Histogram format
 
-	[LogTimeStamp],[IntervalLengthSeconds],[MaxTime],[CompressedPayload]
+	([Tag],)[LogTimeStamp],[IntervalLengthSeconds],[MaxTime],[CompressedPayload]
+
+### Tag value format
+
+	Tag=\s+
+
+The `Tag` is an optional string value used to help provide custom metadata for the Histogram.
+The value is a string.
+The `Tag` value may not include commas, spaces or line breaks.
+If no `Tag` value is provided, then the prefix of `Tag=` and trailing `,` can be omitted.
 
 ### LogTimeStamp value format
 
