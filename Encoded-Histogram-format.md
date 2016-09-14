@@ -2,16 +2,31 @@ The Encoded Histogram format is a binary format of a histogram header and its co
 The format is used as part of the [[V2-Log-Encoding]] to allow histograms to be persisted or shared.
 
 
-# File format
+# Format
 
-	[cookie][lengthOfCompressedContents][CompressedHeader]
-		
+	[Cookie][LengthOfCompressedContents][CompressedHeader]
+
+At a high level, the format is just the cookie to identify the type of histogram, the length of the compressed contents and then the compressed contents.
+
+## Cookie
+
+The cookie is a 32bit integer used to identify the characteristics of the subsequent data.
+The cookie is used to identify the version of the encoding format.
+
+The current format uses a constant value of `478450452` (or `0x1c849314` in hex) for the cookie to represent a v2 encoding.
+
+> As a side note cookie values have been chosen so that when they are base64Encoded the output string will start with "HIST"
+
+## LengthOfCompressedContents
+
+This 32 bit integer value simply defines how long the `[CompressedHeader]` content is.
+
 ## CompressedHeader format
-	
+
 	DEFALTE(
 		[Cookie][payloadLengthInBytes][normalizingIndexOffset][numberOfSignificantValueDigits][lowestTrackableUnitValue][highestTrackableValue][integerToDoubleValueConversionRatio][CompressedContents]		
 	)
-	
+
 The Zlib compressed payload of an HdrHistogram.
 The uncompressed payload is stored in binary in the following format
 
@@ -27,15 +42,15 @@ The uncompressed payload is stored in binary in the following format
 * G. Compressed contents
 
 ### CompressedContents
-		
+
 	ZigZaggedEncoding(
 		[count]*
 	)
-		
+
 A ZigZag encoded (LEB128-64b9B-variant format) compression of the counts for an HdrHistogram.
 The LEB128-64b9B-variant format is
 
- * Little Endian Base128 Encoding 
+ * Little Endian Base128 Encoding
  * 64bit values store as a maximum of 9Bytes. The standard LEB128 can use 10Bytes.
  * Only supports values up to 2^63 (not 2^64) i.e. HdrHistogram only support positive signed long values for counts.
  * Zig Zagged so that common/small positive and negative values use the least amount of space. As counts are only allowed to be 0 or a positive 64bit number, we can use the negative range of numbers to represent consecutive zero values. As it can be very common for there to be numerous consecutive buckets with counts of zero, this can provide significant space saving.
