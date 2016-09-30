@@ -10,7 +10,7 @@ This .NET/C# implementation will follow this direction.
 
 If you wish to contribute, please create an issue first. 
 This allows discussion to happen first and not to catch the administrators off guard.
-Then is the issue is accepted as one that will be accepted, create a [Pull Request](https://help.github.com/articles/using-pull-requests/).
+Then if the issue is marked as accepted, create a [Pull Request](https://help.github.com/articles/using-pull-requests/) to contribute the changes.
 
 Please also review the [[Coding-Guidelines]] and [[Documentation-Guidelines]] to ensure you are keeping the code base standardized.
 
