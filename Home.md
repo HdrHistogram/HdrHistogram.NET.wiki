@@ -2,7 +2,7 @@ Welcome to the HdrHistogram.NET wiki!
 
 Currently under construction. You can find the official HrdHistogram site @ http://hdrhistogram.net
 
-##Contribution
+## Contribution
 
 _HdrHistogram_ is an open source project, contribution is welcome.
 The direction of the [master project](https://github.com/HdrHistogram/HdrHistogram) (the original Java implementation) is given by Gil Tene.
