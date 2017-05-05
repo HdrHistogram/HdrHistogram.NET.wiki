@@ -1,5 +1,5 @@
 
-#V2 HdrHistogram Log format
+# V2 HdrHistogram Log format
 The log format encodes into a single file, multiple histograms with optional shared meta data.
 
 # File format
