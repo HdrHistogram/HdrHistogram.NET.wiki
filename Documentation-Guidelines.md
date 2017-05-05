@@ -6,30 +6,30 @@ We use a few simple conventions to ensure a homogeneous style throughout the ful
 As per any change to the repository, if you have issues with these guidelines then raise an issue or a [Pull Request](https://help.github.com/articles/using-pull-requests/).
 If you find documentation that fails to meet the guidelines, then a fix via a pull request is appreciated.
 
-#Structure
+# Structure
 
-##Language
+## Language
 The documentation will follow US-English spelling.
 Desktop tools like http://markdownpad.com have spell checking features.
 
-##Paragraph structure
+## Paragraph structure
 Each sentence should be written on a single line, and only one sentence per line.
 This makes merging changes easier and also helps identify verbose language.
 
 Paragraphs in Markdown are just one or more lines of consecutive text followed by one or more blank lines.
 
-##Headings
+## Headings
 Heading should be used to structure a document.
 Avoid using other emphasis features like ALLCAPS, *Italics* or **bold** to identify a new topic. 
 Using a header is not only more consistent, but also allows linking to the header.
 
-##Footers
+## Footers
 At the end of a page, it is helpful to link to the next logical page in the documentation.
 If the page is the last in a sub-section then linking back to the index page is useful. 
 
-#Styles
+# Styles
 
-##Code formatting
+## Code formatting
 Blocks of example code should be formatted with the triple back tick format followed by the language
 
 	``` csharp
@@ -82,7 +82,7 @@ For example:
 
  
 
-##File names and paths
+## File names and paths
 When referencing a filename, directory/folder or URI then use standard italics to format. 
 This can be done by surrounding the string with either with a single asterisk (`*`) or a single underscore (`_`) 
 
@@ -93,7 +93,7 @@ Examples:
 * *.\GoogleChartsExample\plotFiles.html*
 
 
-##Tables
+## Tables
 
 Markdown supports [tabular data](https://help.github.com/articles/github-flavored-markdown/#tables).
 Tables could be used to structure data so that is is easily consumable for the reader.
@@ -105,12 +105,12 @@ s      | second(s)
 m      | minute(s)    
 
 
-##Links 
+## Links 
 When referencing another concept, the concept should be linked to.
 Forward and backward references with in a page can be linked to via the header. e.g. link back to [Structure](#structure)
 Links to other documents can either link to the page, or a sub-section/header within the page. 
 External links should be exposed as a the full link e.g. https://github.com/dotnet/roslyn
 
-#Contribution
+# Contribution
 The HdrHistogram documentation is managed as Markdown files in a Git repository hosted on [Github in the gh-pages branch](https://github.com/HdrHistogram/HdrHistogram.NET/tree/gh-pages).
 See the [GitHub Pages](https://pages.github.com/) documentation on how to use the `gh-pages` branch convention for "Project site" documents.
